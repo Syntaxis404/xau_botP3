@@ -2,3 +2,9 @@ pandas
 yfinance
 requests
 pytz
+numpy
+pandas
+pytz
+requests
+watchdog
+yfinance
