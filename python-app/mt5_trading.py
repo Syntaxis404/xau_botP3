@@ -355,13 +355,11 @@ def main():
 
     # 5. Load all state files
     mt5_state      = load_state()
-    balance        = mt5_connector.get_account_info().get("balance", PAPER_STARTING_BALANCE)
-    risk_state     = load_risk_state(balance)
     strategy_state = strategy_manager.load_state()
     cooldown_state = cooldown_manager.load_state()
-    print(f"[MT5] Balance: ${balance}  Open positions: {len(mt5_state['open_positions'])}")
 
-    # 6. Connect to MT5 (or confirm simulation)
+    # 6. Connect to MT5 (or confirm simulation) — must happen BEFORE reading
+    #    account balance so that account_info() has an authenticated session.
     conn = mt5_connector.connect()
     mt5_state["connected"]          = conn["success"]
     mt5_state["mode"]               = conn["mode"]
@@ -371,6 +369,16 @@ def main():
     if conn["success"]:
         mt5_state["last_connected_at"] = timestamp
     print(f"[MT5] {conn['message']}  (latency: {conn['latency_ms']:.0f} ms)")
+
+    # Read live account balance AFTER connect so the MT5 session is active.
+    # In real mode this returns actual broker balance (e.g. $10 demo account).
+    # In simulation mode this returns PAPER_STARTING_BALANCE as a placeholder.
+    if conn["success"] and conn.get("account"):
+        balance = conn["account"].get("balance", PAPER_STARTING_BALANCE)
+    else:
+        balance = mt5_connector.get_account_info().get("balance", PAPER_STARTING_BALANCE)
+    risk_state = load_risk_state(balance)
+    print(f"[MT5] Balance: ${balance}  Open positions: {len(mt5_state['open_positions'])}")
 
     if not conn["success"]:
         _send(

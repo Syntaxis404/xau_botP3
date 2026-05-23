@@ -75,6 +75,11 @@ def load_risk_state(balance: float) -> dict:
     The consecutive losing streak is preserved across days — it only
     resets on a winning trade.
 
+    Balance sync: if the stored starting_balance differs by more than 2x from
+    the live balance, it is updated in place. This handles the transition from
+    paper/simulation mode (where $10,000 was used as a placeholder) to real
+    MT5 demo mode where the actual account balance (e.g. $10) is now known.
+
     Args:
         balance: Current account balance (used as starting balance for
                  a brand-new trading day).
@@ -88,6 +93,14 @@ def load_risk_state(balance: float) -> dict:
         with open(RISK_STATE_FILE) as f:
             state = json.load(f)
         if state.get("date") == today:
+            # Sync starting_balance when live MT5 balance differs significantly
+            # from the stored value (e.g. paper $10,000 vs real $10 demo account).
+            stored = state.get("starting_balance", 0.0)
+            if balance > 0 and stored > 0:
+                ratio = max(stored, balance) / min(stored, balance)
+                if ratio > 2.0:
+                    state["starting_balance"] = round(balance, 2)
+                    save_risk_state(state)
             return state
         # New day — reset daily counters but keep the losing streak
         carry_streak = state.get("consecutive_losses", 0)

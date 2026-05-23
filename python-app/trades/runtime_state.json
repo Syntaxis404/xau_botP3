@@ -1,13 +1,13 @@
 {
   "status": "running",
-  "start_time": "2026-05-23 22:02:27 UTC",
-  "start_timestamp": 1779573747.240588,
-  "restart_count": 22,
+  "start_time": "2026-05-23 22:31:06 UTC",
+  "start_timestamp": 1779575466.057413,
+  "restart_count": 23,
   "total_crashes": 0,
   "last_crash_at": null,
   "last_crash_reason": null,
   "consecutive_failures": 0,
-  "last_healthy_at": "2026-05-23 22:02:28 UTC",
+  "last_healthy_at": "2026-05-23 22:41:06 UTC",
   "recovery_events": [
     {
       "timestamp": "2026-05-23 08:23:40 UTC",
@@ -198,6 +198,11 @@
       "timestamp": "2026-05-23 22:02:27 UTC",
       "type": "STARTUP",
       "message": "Bot started (run #22)"
+    },
+    {
+      "timestamp": "2026-05-23 22:31:06 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #23)"
     }
   ],
   "health_checks": [
@@ -485,9 +490,24 @@
       "time": "2026-05-23 22:02:28 UTC",
       "status": "ok",
       "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 22:31:06 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 22:36:06 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 22:41:06 UTC",
+      "status": "ok",
+      "note": "cycle OK"
     }
   ],
-  "last_cycle_at": "2026-05-23 22:02:28 UTC",
+  "last_cycle_at": "2026-05-23 22:41:06 UTC",
   "paused_at": null,
   "stop_timestamp": 1779568971.176094
 }
