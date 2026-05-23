@@ -1,0 +1,76 @@
+{
+  "events": [
+    {
+      "id": "1779569020540-g4sq",
+      "ts": "2026-05-23T20:43:40.540Z",
+      "type": "bot_start",
+      "label": "Bot started",
+      "detail": "Started via dashboard",
+      "severity": "success"
+    },
+    {
+      "id": "1779568968926-4ed0",
+      "ts": "2026-05-23T20:42:48.926Z",
+      "type": "stop",
+      "label": "Bot stopped",
+      "detail": "Stop command sent from dashboard",
+      "severity": "info"
+    },
+    {
+      "id": "1779568751086-scsm",
+      "ts": "2026-05-23T20:39:11.086Z",
+      "type": "telegram_test",
+      "label": "Telegram test passed",
+      "detail": "Test message delivered successfully",
+      "severity": "success"
+    },
+    {
+      "id": "1779568726519-ek89",
+      "ts": "2026-05-23T20:38:46.519Z",
+      "type": "running",
+      "label": "Bot resumed",
+      "detail": "Resume command sent from dashboard",
+      "severity": "success"
+    },
+    {
+      "id": "1779563147352-5nor",
+      "ts": "2026-05-23T19:05:47.352Z",
+      "type": "paused",
+      "label": "Bot paused",
+      "detail": "Pause command sent from dashboard",
+      "severity": "warning"
+    },
+    {
+      "id": "1779563049779-bl9r",
+      "ts": "2026-05-23T19:04:09.779Z",
+      "type": "bot_start",
+      "label": "Bot started",
+      "detail": "Started via dashboard",
+      "severity": "success"
+    },
+    {
+      "id": "1779563038914-uxf6",
+      "ts": "2026-05-23T19:03:58.914Z",
+      "type": "emergency_stop",
+      "label": "Emergency stop",
+      "detail": "Emergency stop triggered from dashboard",
+      "severity": "error"
+    },
+    {
+      "id": "1779563027749-vgev",
+      "ts": "2026-05-23T19:03:47.749Z",
+      "type": "running",
+      "label": "Bot resumed",
+      "detail": "Resume command sent from dashboard",
+      "severity": "success"
+    },
+    {
+      "id": "1779562927487-50pp",
+      "ts": "2026-05-23T19:02:07.487Z",
+      "type": "paused",
+      "label": "Bot paused",
+      "detail": "Pause command sent from dashboard",
+      "severity": "warning"
+    }
+  ]
+}

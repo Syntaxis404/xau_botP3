@@ -1,44 +1,79 @@
-# [Project name]
+# XAU Master Bot
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+A XAUUSD (gold) algorithmic trading bot with a React dashboard frontend, Express API server, and Python trading engine.
 
 ## Run & Operate
 
-- `pnpm --filter @workspace/api-server run dev` — run the API server (port 5000)
+- `pnpm --filter @workspace/api-server run dev` — run the API server (port 8080, proxied at /api)
+- `pnpm --filter @workspace/dashboard run dev` — run the dashboard UI (port 23183, proxied at /)
+- `python python-app/main.py` — run the Python trading bot directly
 - `pnpm run typecheck` — full typecheck across all packages
 - `pnpm run build` — typecheck + build all packages
-- `pnpm --filter @workspace/api-spec run codegen` — regenerate API hooks and Zod schemas from the OpenAPI spec
-- `pnpm --filter @workspace/db run push` — push DB schema changes (dev only)
-- Required env: `DATABASE_URL` — Postgres connection string
 
 ## Stack
 
 - pnpm workspaces, Node.js 24, TypeScript 5.9
 - API: Express 5
-- DB: PostgreSQL + Drizzle ORM
-- Validation: Zod (`zod/v4`), `drizzle-zod`
-- API codegen: Orval (from OpenAPI spec)
+- Dashboard: React + Vite + Tailwind CSS + shadcn/ui, Wouter routing, TanStack Query
+- Bot: Python 3.11, MetaTrader5 (optional), pandas, numpy, yfinance, TA-Lib
+- Validation: Zod (`zod/v4`)
 - Build: esbuild (CJS bundle)
 
 ## Where things live
 
-_Populate as you build — short repo map plus pointers to the source-of-truth file for DB schema, API contracts, theme files, etc._
+- `python-app/` — Python trading bot engine
+- `python-app/trades/` — JSON file communication channel between API server and bot
+  - `runtime_state.json` — bot health, uptime, cycle timestamps
+  - `control.json` — dashboard → bot commands (running/paused/stop/emergency_stop)
+  - `trades.json` — open and closed trade records
+  - `strategy.json` — strategy selection and performance data
+  - `risk.json` — daily risk engine state
+  - `market.json` — latest market data snapshot
+  - `cooldown.json` — cooldown state
+- `python-app/logs/` — crash logs and activity log (activity_log.jsonl, crash_log.jsonl)
+- `python-app/config/` — saved credentials (telegram.json, mt5.json)
+- `artifacts/api-server/src/routes/` — Express route handlers (one file per domain)
+- `artifacts/dashboard/src/` — React dashboard source
+  - `hooks/use-bot-data.ts` — central data fetching and control hook
+  - `components/Dashboard.tsx` — main dashboard layout
+  - `components/BotControls.tsx` — start/pause/stop/emergency-stop controls
+  - `components/SetupWizard.tsx` — credential configuration UI
+  - `components/Mt5Status.tsx` — MT5 diagnostics panel
+  - `components/EnvHealth.tsx` — Python environment package checker
+  - `components/ActivityTimeline.tsx` — activity event log
 
 ## Architecture decisions
 
-_Populate as you build — non-obvious choices a reader couldn't infer from the code (3-5 bullets)._
+- **File-based IPC**: The Python bot and Node API server communicate purely via JSON files in `python-app/trades/`. No shared database or message queue needed — the bot writes state, the API reads it.
+- **API as a thin proxy**: The Express API server reads/writes JSON files and spawns/signals the Python process. It has no database of its own.
+- **Paper trading by default**: Without a Windows MT5 installation, the bot runs in simulation mode using yfinance price data. MT5 integration is optional.
+- **PWA-capable dashboard**: The dashboard includes a service worker and web app manifest for mobile home-screen installation.
+- **Route CWD resolution**: API routes resolve python-app paths via `path.resolve(process.cwd(), "../../python-app")` — the server must run from `artifacts/api-server/`.
 
 ## Product
 
-_Describe the high-level user-facing capabilities of this app once they exist._
+A gold trading bot dashboard that lets you:
+- Start, pause, resume, or emergency-stop the XAUUSD trading bot
+- Monitor bot health, uptime, recovery events, and crash history
+- View live market data (price, RSI, EMA, ATR, trend, market regime)
+- Track open positions and closed trade P&L
+- Review per-strategy performance (Momentum Breakout, Mean Reversion, Confluence)
+- Monitor risk engine state (daily P&L, trade count, consecutive losses, block status)
+- Configure Telegram alerts and MT5 account credentials via the Setup Wizard
+- Run MT5 connectivity diagnostics
+- Check Python environment package availability
 
 ## User preferences
 
-_Populate as you build — explicit user instructions worth remembering across sessions._
+- Dark terminal-style theme (black background, amber/green accents, monospace font)
+- All credentials stored in local config files or Replit Secrets, never hardcoded
 
 ## Gotchas
 
-_Populate as you build — sharp edges, "always run X before Y" rules._
+- MT5 only runs on Windows — on Linux/Replit it always falls back to simulation mode using yfinance
+- The `python-app/trades/` directory must exist before the API server starts
+- The API server must be rebuilt (`pnpm run dev`) before route changes take effect
+- Do not use `pnpm dev` at the workspace root — use workflow restart instead
 
 ## Pointers
 

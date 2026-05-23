@@ -1,0 +1,23 @@
+{
+  "available": false,
+  "initialized": false,
+  "connected": false,
+  "account_detected": false,
+  "symbol_detected": false,
+  "mode": "unavailable",
+  "reason": "MetaTrader5 package not installed",
+  "detail": "No module named 'MetaTrader5'",
+  "limitation": "MetaTrader5 Python package only works on Windows (current OS: Linux). The MT5 terminal must be running locally for real connections. The bot runs in paper/simulation mode on Linux — this is expected and safe.",
+  "account": null,
+  "symbol_info": null,
+  "response_ms": 0.2,
+  "checked_at": "2026-05-23T20:59:17Z",
+  "platform": "Linux",
+  "steps": [
+    {
+      "name": "Package Import",
+      "ok": false,
+      "message": "MetaTrader5 package not installed: No module named 'MetaTrader5'"
+    }
+  ]
+}

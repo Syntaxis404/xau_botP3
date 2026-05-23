@@ -1,0 +1,493 @@
+{
+  "status": "running",
+  "start_time": "2026-05-23 22:02:27 UTC",
+  "start_timestamp": 1779573747.240588,
+  "restart_count": 22,
+  "total_crashes": 0,
+  "last_crash_at": null,
+  "last_crash_reason": null,
+  "consecutive_failures": 0,
+  "last_healthy_at": "2026-05-23 22:02:28 UTC",
+  "recovery_events": [
+    {
+      "timestamp": "2026-05-23 08:23:40 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #1)"
+    },
+    {
+      "timestamp": "2026-05-23 08:46:16 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #2)"
+    },
+    {
+      "timestamp": "2026-05-23 08:46:49 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #3)"
+    },
+    {
+      "timestamp": "2026-05-23 08:47:18 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #4)"
+    },
+    {
+      "timestamp": "2026-05-23 08:47:18 UTC",
+      "type": "PAUSED",
+      "message": "Bot paused via dashboard control"
+    },
+    {
+      "timestamp": "2026-05-23 08:47:48 UTC",
+      "type": "RESUMED",
+      "message": "Bot resumed via dashboard control"
+    },
+    {
+      "timestamp": "2026-05-23 08:52:49 UTC",
+      "type": "PAUSED",
+      "message": "Bot paused via dashboard control"
+    },
+    {
+      "timestamp": "2026-05-23 08:53:19 UTC",
+      "type": "RESUMED",
+      "message": "Bot resumed via dashboard control"
+    },
+    {
+      "timestamp": "2026-05-23 12:41:30 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #5)"
+    },
+    {
+      "timestamp": "2026-05-23 13:21:51 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #6)"
+    },
+    {
+      "timestamp": "2026-05-23 14:41:38 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #7)"
+    },
+    {
+      "timestamp": "2026-05-23 15:33:21 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #8)"
+    },
+    {
+      "timestamp": "2026-05-23 15:46:21 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #9)"
+    },
+    {
+      "timestamp": "2026-05-23 16:55:11 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #10)"
+    },
+    {
+      "timestamp": "2026-05-23 17:03:22 UTC",
+      "type": "PAUSED",
+      "message": "Bot paused via dashboard control"
+    },
+    {
+      "timestamp": "2026-05-23 17:03:47 UTC",
+      "type": "SHUTDOWN",
+      "message": "Bot stopped cleanly"
+    },
+    {
+      "timestamp": "2026-05-23 17:03:56 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #11)"
+    },
+    {
+      "timestamp": "2026-05-23 17:04:48 UTC",
+      "type": "SHUTDOWN",
+      "message": "Bot stopped cleanly"
+    },
+    {
+      "timestamp": "2026-05-23 17:04:59 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #12)"
+    },
+    {
+      "timestamp": "2026-05-23 17:15:43 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #13)"
+    },
+    {
+      "timestamp": "2026-05-23 17:17:25 UTC",
+      "type": "PAUSED",
+      "message": "Bot paused via dashboard control"
+    },
+    {
+      "timestamp": "2026-05-23 17:17:55 UTC",
+      "type": "SHUTDOWN",
+      "message": "Bot stopped cleanly"
+    },
+    {
+      "timestamp": "2026-05-23 17:18:13 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #14)"
+    },
+    {
+      "timestamp": "2026-05-23 17:44:26 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #15)"
+    },
+    {
+      "timestamp": "2026-05-23 18:50:16 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #16)"
+    },
+    {
+      "timestamp": "2026-05-23 19:02:07 UTC",
+      "type": "PAUSED",
+      "message": "Bot paused via dashboard control"
+    },
+    {
+      "timestamp": "2026-05-23 19:04:03 UTC",
+      "type": "SHUTDOWN",
+      "message": "Bot stopped cleanly"
+    },
+    {
+      "timestamp": "2026-05-23 19:04:13 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #17)"
+    },
+    {
+      "timestamp": "2026-05-23 19:05:49 UTC",
+      "type": "PAUSED",
+      "message": "Bot paused via dashboard control"
+    },
+    {
+      "timestamp": "2026-05-23 20:22:46 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #18)"
+    },
+    {
+      "timestamp": "2026-05-23 20:22:47 UTC",
+      "type": "PAUSED",
+      "message": "Bot paused via dashboard control"
+    },
+    {
+      "timestamp": "2026-05-23 20:38:38 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #19)"
+    },
+    {
+      "timestamp": "2026-05-23 20:38:38 UTC",
+      "type": "PAUSED",
+      "message": "Bot paused via dashboard control"
+    },
+    {
+      "timestamp": "2026-05-23 20:39:14 UTC",
+      "type": "RESUMED",
+      "message": "Bot resumed via dashboard control"
+    },
+    {
+      "timestamp": "2026-05-23 20:42:51 UTC",
+      "type": "SHUTDOWN",
+      "message": "Bot stopped cleanly"
+    },
+    {
+      "timestamp": "2026-05-23 20:43:43 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #20)"
+    },
+    {
+      "timestamp": "2026-05-23 20:58:22 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #21)"
+    },
+    {
+      "timestamp": "2026-05-23 22:02:27 UTC",
+      "type": "STARTUP",
+      "message": "Bot started (run #22)"
+    }
+  ],
+  "health_checks": [
+    {
+      "time": "2026-05-23 08:47:50 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 08:53:20 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 08:58:20 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 09:03:20 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 09:08:20 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 09:13:20 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 09:18:20 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 09:23:20 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 09:28:20 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 12:41:32 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 12:46:31 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 12:51:31 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 12:56:31 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 13:01:31 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 13:21:54 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 13:26:54 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 13:31:54 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 13:36:54 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 13:41:54 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 13:46:54 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 13:51:55 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 13:56:54 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 14:01:54 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 14:06:54 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 14:11:54 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 14:16:54 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 14:21:54 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 14:26:55 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 14:31:54 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 14:41:39 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 14:46:39 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 15:33:25 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 15:38:24 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 15:43:24 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 15:46:22 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 16:55:12 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 17:00:12 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 17:03:58 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 17:05:01 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 17:15:45 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 17:18:14 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 17:23:15 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 17:44:28 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 18:50:17 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 18:55:17 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 19:00:17 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 19:04:14 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 20:39:16 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 20:43:45 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 20:48:45 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 20:58:24 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 21:03:24 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 21:08:24 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 21:13:24 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 21:18:24 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 21:23:24 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    },
+    {
+      "time": "2026-05-23 22:02:28 UTC",
+      "status": "ok",
+      "note": "cycle OK"
+    }
+  ],
+  "last_cycle_at": "2026-05-23 22:02:28 UTC",
+  "paused_at": null,
+  "stop_timestamp": 1779568971.176094
+}
