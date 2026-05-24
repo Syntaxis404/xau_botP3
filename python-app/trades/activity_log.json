@@ -1,6 +1,54 @@
 {
   "events": [
     {
+      "id": "1779582877301-uv9b",
+      "ts": "2026-05-24T00:34:37.301Z",
+      "type": "stop",
+      "label": "Bot stopped",
+      "detail": "Stop command sent from dashboard",
+      "severity": "info"
+    },
+    {
+      "id": "1779582853381-v6nl",
+      "ts": "2026-05-24T00:34:13.381Z",
+      "type": "bot_start",
+      "label": "Bot started",
+      "detail": "Started via dashboard",
+      "severity": "success"
+    },
+    {
+      "id": "1779581783123-s1wt",
+      "ts": "2026-05-24T00:16:23.123Z",
+      "type": "bot_start",
+      "label": "Bot started",
+      "detail": "Started via dashboard",
+      "severity": "success"
+    },
+    {
+      "id": "1779581774268-7oa4",
+      "ts": "2026-05-24T00:16:14.269Z",
+      "type": "emergency_stop",
+      "label": "Emergency stop",
+      "detail": "Emergency stop triggered from dashboard",
+      "severity": "error"
+    },
+    {
+      "id": "1779581756649-fy30",
+      "ts": "2026-05-24T00:15:56.649Z",
+      "type": "running",
+      "label": "Bot resumed",
+      "detail": "Resume command sent from dashboard",
+      "severity": "success"
+    },
+    {
+      "id": "1779581748672-2vnc",
+      "ts": "2026-05-24T00:15:48.672Z",
+      "type": "paused",
+      "label": "Bot paused",
+      "detail": "Pause command sent from dashboard",
+      "severity": "warning"
+    },
+    {
       "id": "1779575463236-oi1t",
       "ts": "2026-05-23T22:31:03.236Z",
       "type": "bot_start",
